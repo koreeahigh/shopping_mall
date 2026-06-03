@@ -1,0 +1,272 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #111;
+  margin: 0;
+}
+
+.clearBtn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #999;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.clearBtn:hover { color: #333; }
+
+/* ─── 레이아웃 ─── */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ─── 아이템 ─── */
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid #111;
+}
+
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.itemImage {
+  width: 100px;
+  height: 130px;
+  background: #f5f4f2;
+  flex-shrink: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.itemImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.itemImage span {
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemName {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+  line-height: 1.4;
+}
+
+.itemOptions {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #888;
+}
+
+.itemOptions span::after {
+  content: '/';
+  margin-left: 8px;
+}
+
+.itemOptions span:last-child::after {
+  content: '';
+}
+
+.itemPrice {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+}
+
+.itemBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.qtyControl {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.qtyControl button {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qtyControl button:hover { background: #f5f5f5; }
+
+.qtyControl span {
+  width: 36px;
+  text-align: center;
+  font-size: 14px;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  line-height: 32px;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.removeBtn:hover { color: #111; }
+
+/* ─── 요약 ─── */
+.summary {
+  position: sticky;
+  top: 80px;
+  border: 1px solid #e8e8e8;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.summaryTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 4px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #555;
+}
+
+.summaryDivider {
+  height: 1px;
+  background: #e8e8e8;
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 15px;
+  background: #111;
+  color: #fff;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: 2px;
+  margin-top: 4px;
+}
+
+.checkoutBtn:hover { background: #333; }
+
+.continueBtn {
+  width: 100%;
+  padding: 13px;
+  background: #fff;
+  color: #111;
+  border: 1px solid #ddd;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.continueBtn:hover { border-color: #111; }
+
+/* ─── 빈 장바구니 ─── */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 0;
+  gap: 20px;
+}
+
+.emptyText {
+  font-size: 15px;
+  color: #888;
+  margin: 0;
+}
+
+.goShopBtn {
+  padding: 12px 28px;
+  background: #111;
+  color: #fff;
+  border: none;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.goShopBtn:hover { background: #333; }
+
+/* ─── 반응형 ─── */
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+}

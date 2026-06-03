@@ -1,0 +1,332 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 0 60px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.heroText {
+  flex: 1;
+}
+
+.heroTag {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.heroTitle {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #111;
+  margin-bottom: 24px;
+}
+
+.heroDesc {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  max-width: 360px;
+  margin-bottom: 36px;
+}
+
+.heroActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.heroPrimaryBtn {
+  padding: 14px 32px;
+  background: #111;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.heroPrimaryBtn:hover {
+  background: #333;
+}
+
+.heroSecondaryBtn {
+  padding: 14px 32px;
+  background: #fff;
+  color: #111;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.heroSecondaryBtn:hover {
+  border-color: #111;
+}
+
+.heroImageBox {
+  width: 420px;
+  height: 520px;
+  background: #f0ede8;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.heroImagePlaceholder {
+  text-align: center;
+  color: #bbb;
+}
+
+.heroImagePlaceholder span {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.heroImagePlaceholder p {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+/* Section */
+.section {
+  padding: 64px 0 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #111;
+}
+
+.sectionMore {
+  font-size: 13px;
+  color: #888;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+.sectionMore:hover {
+  color: #111;
+}
+
+/* 상품 그리드 */
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px 16px;
+}
+
+.productCard {
+  cursor: pointer;
+}
+
+.productCard:hover .productImage {
+  opacity: 0.85;
+}
+
+.productImage {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: #f5f4f2;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  transition: opacity 0.2s;
+  overflow: hidden;
+  position: relative;
+}
+
+.productImageIcon {
+  font-size: 36px;
+  color: #ccc;
+}
+
+.productBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  background: #111;
+  color: #fff;
+  padding: 3px 7px;
+  border-radius: 2px;
+}
+
+.productBrand {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.productName {
+  font-size: 14px;
+  color: #111;
+  margin-bottom: 6px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.productPriceRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.productPrice {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+.productOriginalPrice {
+  font-size: 13px;
+  color: #bbb;
+  text-decoration: line-through;
+}
+
+.productDiscount {
+  font-size: 13px;
+  color: #e44;
+  font-weight: 600;
+}
+
+/* 배너 */
+.banner {
+  margin-top: 64px;
+  background: #111;
+  border-radius: 4px;
+  padding: 60px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bannerText h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+
+.bannerText p {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.bannerBtn {
+  padding: 14px 32px;
+  background: #fff;
+  color: #111;
+  border: none;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.bannerBtn:hover {
+  background: #f0f0f0;
+}
+
+/* 스켈레톤 */
+.skeletonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skeletonImage {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: #ececec;
+  border-radius: 2px;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.skeletonLine {
+  height: 13px;
+  background: #ececec;
+  border-radius: 2px;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.emptyText {
+  font-size: 14px;
+  color: #bbb;
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* 카테고리 */
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.categoryCard {
+  aspect-ratio: 1;
+  background: #f5f4f2;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 10px;
+  transition: background 0.2s;
+}
+
+.categoryCard:hover {
+  background: #eeecea;
+}
+
+.categoryIcon {
+  font-size: 28px;
+}
+
+.categoryLabel {
+  font-size: 13px;
+  color: #333;
+  letter-spacing: 0.05em;
+}

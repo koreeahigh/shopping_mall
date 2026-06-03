@@ -1,0 +1,328 @@
+.layout {
+  display: flex;
+  min-height: calc(100vh - 60px);
+  background: #f7f7f7;
+}
+
+/* 사이드바 */
+.sidebar {
+  width: 200px;
+  min-width: 200px;
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+  padding: 24px 0;
+  position: sticky;
+  top: 60px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+}
+
+.sideGroup {
+  margin-bottom: 8px;
+}
+
+.sideGroupTitle {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #aaa;
+  padding: 10px 20px 4px;
+  text-transform: uppercase;
+}
+
+.sideItem {
+  display: block;
+  width: 100%;
+  padding: 8px 20px;
+  font-size: 13px;
+  color: #444;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.1s, color 0.1s;
+}
+
+.sideItem:hover {
+  background: #f5f5f5;
+  color: #111;
+}
+
+.sideItemActive {
+  color: #111;
+  font-weight: 600;
+  background: #f0f0f0;
+}
+
+.sideDivider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 12px 0;
+}
+
+/* 메인 콘텐츠 */
+.main {
+  flex: 1;
+  padding: 32px;
+  overflow-x: auto;
+}
+
+.pageTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 24px;
+  letter-spacing: -0.01em;
+}
+
+/* 카드 패널 */
+.panel {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.panelTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+/* 통계 카드 그리드 */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.statCard {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+  letter-spacing: 0.03em;
+}
+
+.statValue {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: -0.02em;
+}
+
+.statSub {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.statUp   { color: #2ecc71; }
+.statDown { color: #e74c3c; }
+
+/* 테이블 */
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th {
+  padding: 10px 12px;
+  border-bottom: 2px solid #e5e5e5;
+  text-align: left;
+  font-size: 11px;
+  color: #888;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 12px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+  vertical-align: middle;
+}
+
+.table tr:hover td {
+  background: #fafafa;
+}
+
+/* 배지 */
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.badgeGreen  { background: #e8f8f0; color: #27ae60; }
+.badgeBlue   { background: #e8f0ff; color: #2563eb; }
+.badgeYellow { background: #fff8e1; color: #f59e0b; }
+.badgeRed    { background: #ffeaea; color: #e74c3c; }
+.badgeGray   { background: #f0f0f0; color: #888; }
+
+/* 버튼 */
+.btnPrimary {
+  padding: 8px 18px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  font-size: 13px;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+}
+
+.btnPrimary:hover { background: #333; }
+
+.btnOutline {
+  padding: 7px 16px;
+  background: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btnOutline:hover { border-color: #111; color: #111; }
+
+.btnSmall {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btnSmall:hover { border-color: #555; }
+
+/* 툴바 */
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.searchInput {
+  padding: 7px 12px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 13px;
+  outline: none;
+  width: 220px;
+}
+
+.searchInput:focus { border-color: #111; }
+
+/* 차트 플레이스홀더 */
+.chartBox {
+  height: 180px;
+  background: #fafafa;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 20px 16px 0;
+  gap: 8px;
+}
+
+.chartBar {
+  flex: 1;
+  border-radius: 2px 2px 0 0;
+  background: #111;
+  opacity: 0.15;
+  transition: opacity 0.2s;
+  position: relative;
+}
+
+.chartBar:hover { opacity: 0.35; }
+
+.chartBarActive { opacity: 0.85 !important; }
+
+.chartLabels {
+  display: flex;
+  justify-content: space-around;
+  padding: 6px 16px 0;
+  gap: 8px;
+}
+
+.chartLabel {
+  flex: 1;
+  font-size: 10px;
+  color: #bbb;
+  text-align: center;
+}
+
+/* 접근 거부 */
+.denied {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+}
+
+.deniedIcon { font-size: 48px; }
+.deniedText { font-size: 16px; color: #888; }
+
+/* 폼 그리드 */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formLabel {
+  font-size: 12px;
+  color: #666;
+  letter-spacing: 0.03em;
+}
+
+.formInput {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 13px;
+  outline: none;
+}
+
+.formInput:focus { border-color: #111; }
+
+.formTextarea {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 13px;
+  outline: none;
+  resize: vertical;
+  min-height: 80px;
+}
